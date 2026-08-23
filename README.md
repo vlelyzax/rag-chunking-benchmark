@@ -1,2 +1,3 @@
-# rag-chunking-benchmark
-Compare recursive, sliding window, and semantic text chunking strategies for RAG pipelines.
+# RAG Chunking Benchmark
+
+Compare document splitting strategies for LLM retrieval systems.
